@@ -1,0 +1,19 @@
+name: DevOps Workflow
+
+on:
+  push:
+    branches: [ "main" ]
+
+env:
+  MESSAGE: "Hello from GitHub Actions 🚀"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v3
+
+    - name: Print Message
+      run: echo $MESSAGE
